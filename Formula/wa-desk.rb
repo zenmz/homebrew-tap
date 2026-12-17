@@ -1,8 +1,8 @@
 class WaDesk < Formula
-  desc "Lightweight native WhatsApp client for macOS: one window, multi-account, privacy blur, bookmarks, tags, quiet hours"
+  desc "Lightweight native WhatsApp client for macOS: one window, multi-account, privacy blur, bookmarks, tags, quiet hours, AI auto-reply"
   homepage "https://github.com/zenmz/wa-desk"
-  url "https://github.com/zenmz/wa-desk/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "33e85f04feccc8a6b0dfcb6b9fb74775af74b4a43bd5948ad5bf9f534487b133"
+  url "https://github.com/zenmz/wa-desk/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "ff4e89592add881ba064f19ff5baf8eca75d0def8b48205af92477cdbced59af"
   head "https://github.com/zenmz/wa-desk.git", branch: "main"
 
   depends_on macos: :sonoma
